@@ -2,14 +2,24 @@
 
 # Hi there, I'm Yashraj Jagdale 👋
 
-**Aspiring AI/ML & Full-Stack Engineer** based in Mumbai, India.
+**Aspiring AI/ML Data Science & Data Engineering & Full-Stack Engineer** based in Mumbai, India.
+
+<!-- Badges row 1: Status & Location -->
+  <img src="https://img.shields.io/badge/Location-Mumbai%2C%20India-blue?style=flat&logo=map" alt="Location" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-brightgreen?style=flat" alt="Open to work" />
+  
+  <!-- Badges row 2: Education & Focus -->
+  <img src="https://img.shields.io/badge/Education-B.Sc.%20Computer%20Science%20%2B%20B.A.%20Economics-0077B5?style=flat&logo=google-scholar" alt="Education" />
+  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%7C%20RAG%20%7C%20Multi-Agent%20Systems-%2300C4B4?style=flat" alt="Focus" />
+</div>
 
 ### About Me
-- 🎓 B.Sc in Computer Science + B.A in Economics from CODE MU
-- 💡 Passionate about building intelligent AI systems, data-driven applications, and automation tools
-- 🔭 Currently exploring Multi-Agent AI, RAG systems, and modern full-stack development
-- 🌱 Always learning: GenAI, Cloud, DevOps best practices
-
+- 🎓 **B.Sc. in Computer Science + B.A. in Economics** from CODE MU
+- 💡 Passionate about building **intelligent systems**, data-driven applications, and automation tools
+- 🔭 Currently working on **Multi-Agent AI systems**, **RAG applications**, and modern full-stack data tools
+- 🌱 Learning: GenAI, MLOps, Cloud (AWS/Azure), DevOps
+- 📍 Open to **AI/ML Engineer**, **Data Science** or **Data Engineer**, or **Full-Stack AI** roles
+- 
 ### Tech Stack
 **Languages**: Python, C++, JavaScript, SQL.  
 **AI/ML**: PyTorch/TensorFlow, Scikit-learn, CrewAI, Groq, LangChain, RAG.
@@ -19,8 +29,33 @@
 **Web/Backend**: Flask, Next.js, Streamlit, PostgreSQL.  
 **Tools**: Git, Docker, Linux, Jupyter, Anaconda.  
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)  
+
+**AI/ML & Data**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF6B00?style=flat)
+![Groq](https://img.shields.io/badge/Groq-00FF9F?style=flat)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+
+**Web & Backend**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+
+**Cloud & Tools**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+
+
+**Certifications and Badges**
 ![Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
 ![Microsoft Fabric Environment](https://learn.microsoft.com/api/achievements/share/en-us/YASHRAJJAGDALE-0733/WVVXQRFN?sharingId=A8A0015DD29D629B)
 ![Introduction to AI in Azure](https://learn.microsoft.com/api/achievements/share/en-us/YASHRAJJAGDALE-0733/DUXZYH8J?sharingId=A8A0015DD29D629B)
@@ -42,7 +77,7 @@
 ![Machine Learning Operations (MLOps) with Vertex AI : Model Evaluation](https://www.skills.google/public_profiles/d4fd5f02-9bb2-4d35-96cd-406d54af6beb/badges/22680510?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share)
 ![Working with Containers: Introduction to Docker Course](https://www.codecademy.com/profiles/yashraj9892/certificates/a57df1fc9e664fbaa67a50f3c5bedd83)
 ![Generative AI on AWS: Deploying & Managing GenAI Services on AWS Course](https://www.codecademy.com/profiles/yashraj9892/certificates/1175b951dc2a4e7696b093f097e2be84)
-*(Add more badges via https://shields.io)*
+
 
 ### Featured Projects
 - **[Multi-Agent-AI-Research-Generator](https://multi-agent-ai-research-generator-eelc2ntyyqhh5qyyezmgd8.streamlit.app/)** — Multi-agent system using CrewAI + Groq
@@ -53,13 +88,16 @@
 - **[Pro-RAG-Document Document Intelligence Assitant](https://pro-rag-document-intelligence-vxlhsubmuun7cnx8zra3ux.streamlit.app/)** - LLama + Langchain + GROQ + Python
 - **[Image_Recognition_System](https://huggingface.co/spaces/yash9892/Image-Recognition-System)** - Python + Flask + Tensorflow + Keras + HTML + CSS + Dashboard
 - **[API_Performance_Monitor](https://uncoiled-eclipse-strobe.ngrok-free.dev)** - Python + SQLite + Dashboard
-  
+
+
+### 📊 GitHub Stats
+![Yashraj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yashraj022381&show_icons=true&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yashraj022381&layout=compact&theme=radical&hide_border=true)
+
+
 ### Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/yashraj-jagdale-2784b6297)
-- Email: [your.email@example.com]
+- Email: [y.g.jagdale98@gmail.com]
 
----
-*Open to opportunities | Let's build something impactful together!*<!--
-**yashraj022381/yashraj022381** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+*Open to collaboration and opportunities | Let's build impactful AI solutions together! 🚀*
 
