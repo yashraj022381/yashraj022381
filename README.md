@@ -11,13 +11,13 @@
 - 🌱 Always learning: GenAI, Cloud, DevOps best practices
 
 ### Tech Stack
-**Languages**: Python, C++, JavaScript, SQL  
-**AI/ML**: PyTorch/TensorFlow, Scikit-learn, CrewAI, Groq, LangChain, RAG
+**Languages**: Python, C++, JavaScript, SQL.  
+**AI/ML**: PyTorch/TensorFlow, Scikit-learn, CrewAI, Groq, LangChain, RAG.
 **Data ML Workflows**: LangChain, LangGraph, CrewAI, Groq, RAG, Hugging Face, Scikit-Learn, MLOPS, ML API, BigQuery ML. 
 **Cloud & DevOps**: Vercel, AWS, Azure AI, Docker, Kubernetes, Git, GitHub Actions, Google Cloud.
 **Visualization & Apps**: Streamlit, Gradio, Jupyter Notebook, Google Colab, Power BI (basic).
-**Web/Backend**: Flask, Next.js, Streamlit, PostgreSQL  
-**Tools**: Git, Docker, Linux, Jupyter, Anaconda  
+**Web/Backend**: Flask, Next.js, Streamlit, PostgreSQL.  
+**Tools**: Git, Docker, Linux, Jupyter, Anaconda.  
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)  
