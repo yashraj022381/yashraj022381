@@ -19,7 +19,7 @@
 - 🔭 Currently working on **Multi-Agent AI systems**, **RAG applications**, and modern full-stack data tools
 - 🌱 Learning: GenAI, MLOps, Cloud (AWS/Azure), DevOps
 - 📍 Open to **AI/ML Engineer**, **Data Science** or **Data Engineer**, or **Full-Stack AI** roles
-- 
+  
 ### Tech Stack
 **Languages**: Python, C++, JavaScript, SQL.  
 **AI/ML**: PyTorch/TensorFlow, Scikit-learn, CrewAI, Groq, LangChain, RAG.
