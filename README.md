@@ -2,7 +2,7 @@
 
 # Hi there, I'm Yashraj Jagdale 👋
 
-**Aspiring AI/ML Data Science & Data Engineering & Full-Stack Engineer** based in Mumbai, India.
+**Aspiring AI/ML Data Science / Data Engineering & Python Developer / Full-Stack Engineer** based in Mumbai, India.
 
 <!-- Badges row 1: Status & Location -->
   <img src="https://img.shields.io/badge/Location-Mumbai%2C%20India-blue?style=flat&logo=map" alt="Location" />
@@ -95,6 +95,10 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yashraj022381&layout=compact&theme=radical&hide_border=true)
 
+### Current Focus:
+- Developing robust GenAI / AI Agents solutions using LangChain, CrewAI, Groq, Claude, Cursor and Llama models.
+- Building secure, high-performance REST APIs and data pipelines.
+- Learning MLOps and production deployment best practices.
 
 ### Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/yashraj-jagdale-2784b6297)
