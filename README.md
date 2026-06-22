@@ -10,7 +10,6 @@
   
   <!-- Badges row 2: Education & Focus -->
   <img src="https://img.shields.io/badge/Education-B.Sc.%20Computer%20Science%20%2B%20B.A.%20Economics-0077B5?style=flat&logo=google-scholar" alt="Education" />
-  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%7C%20RAG%20%7C%20Multi-Agent%20Systems-%2300C4B4?style=flat" alt="Focus" />
 </div>
 
 ### About Me
