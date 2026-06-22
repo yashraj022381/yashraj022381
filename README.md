@@ -14,20 +14,20 @@
 </div>
 
 ### About Me
-- 🎓 **B.Sc. in Computer Science + B.A. in Economics** from CODE MU
-- 💡 Passionate about building **intelligent systems**, data-driven applications, and automation tools
-- 🔭 Currently working on **Multi-Agent AI systems**, **RAG applications**, and modern full-stack data tools
-- 🌱 Learning: GenAI, MLOps, Cloud (AWS/Azure), DevOps
-- 📍 Open to **AI/ML Engineer**, **Data Science** or **Data Engineer**, or **Full-Stack AI** roles
+- 🎓 **B.Sc. in Computer Science + B.A. in Economics** from CODE MU:
+- 💡 Passionate about building **intelligent systems**, data-driven applications, and automation tools.
+- 🔭 Currently working on **Multi-Agent AI systems**, **RAG applications**, and modern full-stack data tools.
+- 🌱 Learning: GenAI, MLOps, Cloud (AWS/Azure), DevOps.
+- 📍 Open to **AI/ML Engineer**, **Data Science** or **Data Engineer**, **Full-Stack AI** or **Python Developer** roles.
   
 ### Tech Stack
 **Languages**: Python, C++, JavaScript, SQL.  
-**AI/ML**: PyTorch/TensorFlow, Scikit-learn, CrewAI, Groq, LangChain, RAG.
+**AI/ML**: PyTorch/TensorFlow, Scikit-learn, CrewAI, Groq, LangChain, RAG, Agentic-RAG.
 **Data ML Workflows**: LangChain, LangGraph, CrewAI, Groq, RAG, Hugging Face, Scikit-Learn, MLOPS, ML API, BigQuery ML. 
 **Cloud & DevOps**: Vercel, AWS, Azure AI, Docker, Kubernetes, Git, GitHub Actions, Google Cloud.
 **Visualization & Apps**: Streamlit, Gradio, Jupyter Notebook, Google Colab, Power BI (basic).
 **Web/Backend**: Flask, Next.js, Streamlit, PostgreSQL.  
-**Tools**: Git, Docker, Linux, Jupyter, Anaconda.  
+**Tools**: Git, Docker, Kurbentes, Linux, Jupyter, Anaconda.  
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
